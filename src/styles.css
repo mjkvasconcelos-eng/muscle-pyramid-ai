@@ -56,3 +56,14 @@ header{background:rgba(10,16,11,.76);backdrop-filter:blur(16px);border-bottom:1p
 footer{color:#829181}
 @media(max-width:720px){.welcome{padding:22px 18px;border-radius:14px}.stat,.panel{border-radius:12px}.stat:hover,.panel:hover{transform:none}.exercise-card:hover{transform:none}.content{padding-top:18px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Mapa muscular e alerta sonoro do descanso */
+.muscle-map{margin:18px 0 8px;padding:16px;border:1px solid #435c3d;border-radius:14px;background:radial-gradient(circle at 50% 35%,#314a3155,transparent 55%),linear-gradient(145deg,#1b2a1d,#101811);box-shadow:inset 0 1px 0 #ffffff14,0 10px 22px #0003}
+.muscle-map-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.muscle-map-head span{font-size:9px;letter-spacing:1.4px;font-weight:800;color:#c4ff72}
+.muscle-map-head small{font-size:9px;color:#91a18f}
+.muscle-map svg{display:block;width:min(100%,320px);height:190px;margin:8px auto 0;filter:drop-shadow(0 8px 10px #0005)}
+.muscle-map p{text-align:center;margin:0;color:#c6d7c3;font-size:10px}
+.timer-panel>strong{font-variant-numeric:tabular-nums}
+@media(max-width:480px){.muscle-map-head{align-items:flex-start;flex-direction:column;gap:5px}.muscle-map svg{height:175px}}
