@@ -16,7 +16,7 @@ npm run dev
 
 ## Status — MVP 0.2.0
 - Perfil inicial com objetivo, nível, disponibilidade e equipamentos.
-- Sugestão de exercícios por objetivo.
+- Sugestão de exercícios por objetivo.\n- Avaliação física com peso, cintura, peitoral, braço, coxa e quadril.\n- Histórico e comparação simples com a avaliação anterior.
 - Registro local de séries, repetições, carga e RIR.
 - Histórico básico de treinos.
 - PWA com ícone SVG.
