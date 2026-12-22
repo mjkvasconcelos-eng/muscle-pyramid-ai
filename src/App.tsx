@@ -24,10 +24,10 @@ function MuscleMap({ muscles }:{muscles:string}) {
    <path d="M143 148 L157 148 L151 194 L138 194Z"/><path d="M163 148 L177 148 L182 194 L169 194Z"/>
   </g>
   <g fill="#c4ff72" stroke="#e4ffbd" strokeWidth="1.2">
-   {#if arm}<path d="M139 49 L119 57 L108 91 L118 94 L134 72 L145 61Z"/><path d="M181 49 L201 57 L212 91 L202 94 L186 72 L175 61Z"/>{/if}
-   {#if chest}<path d="M146 53 Q160 46 174 53 L171 75 L149 75Z"/>{/if}
-   {#if core}<path d="M146 78 L174 78 L175 114 L145 114Z"/>{/if}
-   {#if legs}<path d="M145 118 L158 118 L151 146 L142 146Z"/><path d="M162 118 L175 118 L178 146 L169 146Z"/><path d="M143 149 L155 149 L149 188 L139 188Z"/><path d="M165 149 L177 149 L181 188 L171 188Z"/>{/if}
+   {arm&&<><path d="M139 49 L119 57 L108 91 L118 94 L134 72 L145 61Z"/><path d="M181 49 L201 57 L212 91 L202 94 L186 72 L175 61Z"/></>}
+   {chest&&<path d="M146 53 Q160 46 174 53 L171 75 L149 75Z"/>}
+   {core&&<path d="M146 78 L174 78 L175 114 L145 114Z"/>}
+   {legs&&<><path d="M145 118 L158 118 L151 146 L142 146Z"/><path d="M162 118 L175 118 L178 146 L169 146Z"/><path d="M143 149 L155 149 L149 188 L139 188Z"/><path d="M165 149 L177 149 L181 188 L171 188Z"/></>}
   </g>
  </svg><p>{muscles}</p></div>;
 }
