@@ -14,5 +14,11 @@ npm install
 npm run dev
 ```
 
-## Status
-Versão inicial de interface. Dados demonstrativos não são prescrições individuais. Autenticação, persistência, motor de treino, nutrição e IA serão implementados nas próximas etapas.
+## Status — MVP 0.2.0
+- Perfil inicial com objetivo, nível, disponibilidade e equipamentos.
+- Sugestão de exercícios por objetivo.
+- Registro local de séries, repetições, carga e RIR.
+- Histórico básico de treinos.
+- PWA com ícone SVG.
+
+**Importante:** os dados ficam somente no navegador/aparelho atual (localStorage), sem conta ou sincronização. O plano é uma sugestão geral, não uma prescrição individual. Nutrição completa, avaliações, autenticação, banco de dados e IA conectada ainda serão implementados.
