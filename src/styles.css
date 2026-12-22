@@ -12,3 +12,47 @@
 
 /* Exercícios individuais e temporizador */
 .exercise-menu{display:grid;gap:8px;margin-top:12px}.exercise-card{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:14px;background:#202a21;border:1px solid #344235;border-radius:9px;color:#edf3ec}.exercise-card:hover{border-color:#b8ed70;background:#263528}.exercise-number{font:800 16px Manrope;color:#b8ed70}.exercise-card span:nth-child(2){display:flex;flex-direction:column;gap:5px;flex:1}.exercise-card b{font-size:12px}.exercise-card small{font-size:9px;color:#91a18f}.exercise-card>svg{color:#a9c98a}.back-exercise{width:auto;display:inline-flex;gap:8px;margin:0 0 14px;padding:10px 13px}.exercise-detail h1{margin:9px 0 18px}.exercise-detail h2{margin:22px 0 8px}.exercise-detail>p{font-size:12px;line-height:1.7;color:#b8c5b8}.exercise-hero{display:flex;align-items:center;gap:13px;background:#26382a;border:1px solid #3a503b;border-radius:10px;padding:16px;color:#b8ed70}.exercise-hero div{display:flex;flex-direction:column;gap:6px}.exercise-hero b,.exercise-tip>b{font-size:9px;letter-spacing:1.1px}.exercise-hero span{font-size:11px;color:#e0eade}.execution-steps{list-style:none;padding:0;margin:12px 0;display:grid;gap:10px}.execution-steps li{display:flex;align-items:flex-start;gap:11px;color:#c7d2c7;font-size:11px;line-height:1.6}.execution-steps li b{flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#2a392b;color:#b8ed70}.exercise-tip{padding:13px;background:#202a21;border:1px solid #344235;border-radius:9px;margin-top:18px}.exercise-tip>b{color:#b8ed70}.exercise-tip p{font-size:10px;color:#aab7aa;line-height:1.6;margin:7px 0 0}.set-progress{margin:14px 0 18px}.set-progress>b{font-size:10px}.set-progress>span{float:right;color:#b8ed70;font-size:10px}.set-progress>div{height:6px;border-radius:9px;background:#303c31;overflow:hidden;margin-top:9px}.set-progress i{display:block;height:100%;background:#b8ed70;border-radius:9px;transition:width .2s}.timer-panel{margin:18px 0;padding:18px;background:#111912;border:1px solid #3b4b3d;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:9px}.timer-panel>label{display:flex;align-items:center;gap:7px}.timer-panel>strong{font:800 clamp(38px,8vw,56px) Manrope;color:#b8ed70;letter-spacing:2px}.timer-panel>small{font-size:10px;color:#9eac9e}.timer-actions{display:flex;gap:9px;width:100%;margin-top:8px}.timer-actions button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;margin:0}.next-exercise{margin-top:12px}@media(max-width:720px){.exercise-card{padding:13px}.exercise-detail{padding:16px}.timer-actions{flex-direction:column}.timer-actions button{width:100%}}
+
+
+/* VISUAL REFRESH 3D — Muscle Pyramid AI */
+:root{color-scheme:dark;--mp-lime:#c4ff72;--mp-bg:#080d0a;--mp-surface:#121b15;--mp-edge:rgba(190,255,135,.13)}
+body{background:radial-gradient(ellipse at 78% -10%,rgba(102,151,65,.17),transparent 36%),radial-gradient(ellipse at 0% 55%,rgba(44,87,52,.12),transparent 34%),#080d0a}
+.shell{background:transparent}
+.sidebar{background:linear-gradient(160deg,#17231a 0%,#0d140f 68%,#101912 100%);border-right:1px solid rgba(194,255,142,.13);box-shadow:12px 0 40px #0005}
+.brandIcon{background:linear-gradient(145deg,#e0ffad,#8acb4c);box-shadow:0 7px 20px #9de85b35,inset 0 1px 0 #ffffffa6;border:1px solid #e0ffad}
+.nav{transition:transform .2s,background .2s,box-shadow .2s;color:#aab9ab}
+.nav:hover{transform:translateX(3px);background:linear-gradient(100deg,#293c2b,#1b291e);box-shadow:inset 3px 0 var(--mp-lime)}
+.nav.selected{background:linear-gradient(110deg,#314a30,#1c2b1f);color:#d7ffac;box-shadow:inset 3px 0 var(--mp-lime),0 5px 16px #0004}
+.coach{background:linear-gradient(145deg,#293d2a,#18251a);border:1px solid #496448;box-shadow:inset 0 1px 0 #ffffff12,0 10px 25px #0003}
+header{background:rgba(10,16,11,.76);backdrop-filter:blur(16px);border-bottom:1px solid rgba(190,255,135,.12);position:sticky;top:0;z-index:3;box-shadow:0 8px 25px #0002}
+.content{perspective:1200px}
+.welcome{position:relative;isolation:isolate;padding:28px 30px;border:1px solid #42563d;border-radius:18px;background:radial-gradient(circle at 85% 20%,#4c6d3b77,transparent 34%),linear-gradient(125deg,#263b29 0%,#17251a 48%,#101a13 100%);box-shadow:0 18px 38px #0006,inset 0 1px 0 #ffffff20,inset 0 -18px 35px #0002;overflow:hidden}
+.welcome:after{content:"";position:absolute;z-index:-1;width:190px;height:190px;right:8%;top:-90px;border:1px solid #c6ff7b26;border-radius:50%;box-shadow:0 0 0 20px #c6ff7b08,0 0 0 42px #c6ff7b05}
+.welcome h1{max-width:650px;text-shadow:0 5px 22px #0008}
+.stat,.panel{background:linear-gradient(145deg,rgba(29,42,31,.98),rgba(15,23,17,.98));border:1px solid rgba(185,236,151,.14);border-radius:15px;box-shadow:0 12px 28px #0004,inset 0 1px 0 #ffffff0d,inset 0 -10px 24px #0002;transition:transform .22s,border-color .22s,box-shadow .22s}
+.stat:hover,.panel:hover{border-color:rgba(194,255,135,.28);box-shadow:0 16px 34px #0005,inset 0 1px 0 #ffffff12}
+.stat{position:relative;overflow:hidden}
+.stat:after{content:"";position:absolute;right:-20px;top:-25px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,#b8ed701b,transparent 68%);pointer-events:none}
+.stat strong{color:#f0f7ed;text-shadow:0 2px 12px #b8ed7020}
+.session{background:linear-gradient(145deg,#365438,#1b2c1e);border:1px solid #57764d;box-shadow:inset 0 2px 0 #ffffff18,0 10px 22px #0004}
+.primary{background:linear-gradient(135deg,#d8ff9b 0%,#a9e65f 48%,#83c844 100%);border:1px solid #d9ff9e;color:#14200f;border-radius:9px;box-shadow:0 6px 0 #527b31,0 10px 20px #8fce4b26,inset 0 1px 0 #ffffffa6;transform:translateY(0);transition:transform .15s,box-shadow .15s,filter .15s}
+.primary:hover:not(:disabled){filter:brightness(1.07);transform:translateY(-2px);box-shadow:0 8px 0 #527b31,0 14px 24px #8fce4b35,inset 0 1px 0 #ffffffa6}
+.primary:active:not(:disabled){transform:translateY(4px);box-shadow:0 2px 0 #527b31,0 5px 12px #0004}
+.secondary{background:linear-gradient(145deg,#2b3b2d,#18251b);border:1px solid #50644e;color:#d5f5bb;box-shadow:0 5px 0 #0a100b,0 9px 17px #0003,inset 0 1px 0 #ffffff12;transition:transform .15s,filter .15s}
+.secondary:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.exercise-card{background:linear-gradient(115deg,#293b2b,#17231a);border:1px solid #40573e;border-radius:12px;box-shadow:0 6px 0 #0a110b,0 10px 18px #0003,inset 0 1px 0 #ffffff12;transition:transform .18s,box-shadow .18s,border-color .18s}
+.exercise-card:hover{transform:translateY(-3px) scale(1.006);border-color:#b8ed70;box-shadow:0 9px 0 #0a110b,0 15px 24px #0005,inset 0 1px 0 #ffffff18}
+.exercise-number{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,#4a6740,#263c29);border:1px solid #6c8e59;box-shadow:inset 0 1px 0 #ffffff24,0 4px 10px #0004}
+.exercise-hero{background:radial-gradient(circle at 90% 10%,#56794b55,transparent 42%),linear-gradient(140deg,#314b33,#17251a);border:1px solid #58734d;box-shadow:0 10px 22px #0004,inset 0 1px 0 #ffffff20}
+.execution-steps li{background:linear-gradient(110deg,#1b2a1e,#141e16);border:1px solid #2f4231;border-radius:10px;padding:10px;box-shadow:0 5px 12px #0002}
+.execution-steps li b{background:linear-gradient(145deg,#4b6b3c,#263b28);border:1px solid #6c9155;box-shadow:0 3px 7px #0005}
+.exercise-tip{background:linear-gradient(145deg,#2c3d2a,#19261b);border:1px solid #4a6542;box-shadow:inset 0 1px 0 #ffffff12,0 8px 18px #0003}
+.timer-panel{background:radial-gradient(circle at 50% 0%,#344d3055,transparent 55%),linear-gradient(150deg,#1b2a1d,#0d150f);border:1px solid #506b47;box-shadow:inset 0 2px 0 #ffffff14,0 14px 28px #0005}
+.timer-panel>strong{text-shadow:0 0 25px #b8ed7050}
+.fields input,.fields select,.notes-label textarea{background:linear-gradient(145deg,#0c140e,#172219);border:1px solid #405440;box-shadow:inset 0 3px 8px #0005,inset 0 1px 0 #ffffff08}
+.fields input:focus,.fields select:focus,.notes-label textarea:focus{outline:1px solid #c4ff72;box-shadow:0 0 0 3px #b8ed7020,inset 0 2px 7px #0005}
+.measure-grid>div,.nutrition-results>div,.macro-cards>div{background:linear-gradient(145deg,#2a3b2b,#17241a);border:1px solid #425b40;box-shadow:0 7px 15px #0003,inset 0 1px 0 #ffffff12}
+.modal{background:linear-gradient(145deg,#202e22,#111a13);border:1px solid #536a4c;box-shadow:0 30px 90px #000b,inset 0 1px 0 #ffffff18}
+footer{color:#829181}
+@media(max-width:720px){.welcome{padding:22px 18px;border-radius:14px}.stat,.panel{border-radius:12px}.stat:hover,.panel:hover{transform:none}.exercise-card:hover{transform:none}.content{padding-top:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
