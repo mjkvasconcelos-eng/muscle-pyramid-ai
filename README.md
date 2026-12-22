@@ -14,11 +14,13 @@ npm install
 npm run dev
 ```
 
-## Status — MVP 0.2.0
+## Status — MVP 0.3.0
 - Perfil inicial com objetivo, nível, disponibilidade e equipamentos.
-- Sugestão de exercícios por objetivo.\n- Avaliação física com peso, cintura, peitoral, braço, coxa e quadril.\n- Histórico e comparação simples com a avaliação anterior.
+- Sugestão de exercícios por objetivo.
+- Avaliação física com peso, cintura, peitoral, braço, coxa e quadril.
+- Histórico e comparação simples com a avaliação anterior.
 - Registro local de séries, repetições, carga e RIR.
 - Histórico básico de treinos.
 - PWA com ícone SVG.
 
-**Importante:** os dados ficam somente no navegador/aparelho atual (localStorage), sem conta ou sincronização. O plano é uma sugestão geral, não uma prescrição individual. Nutrição completa, avaliações, autenticação, banco de dados e IA conectada ainda serão implementados.
+**Importante:** os dados ficam somente no navegador/aparelho atual (localStorage), sem conta ou sincronização. O plano é uma sugestão geral, não uma prescrição individual. Nutrição completa, autenticação, banco de dados e IA conectada ainda serão implementados.
