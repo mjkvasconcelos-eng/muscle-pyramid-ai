@@ -7,3 +7,5 @@
 
 /* Nutrição inteligente 0.4.0 */
 .consent{display:flex;align-items:flex-start;gap:9px;color:#b7c4b8;font-size:10px;line-height:1.5;margin:14px 0}.consent input{accent-color:#b8ed70;flex:none;margin-top:1px}.nutrition-kcal{font:800 34px Manrope;color:#b8ed70;margin:18px 0}.nutrition-kcal small{font:400 11px 'DM Sans';color:#9aa79b}.nutrition-results,.macro-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}.nutrition-results>div,.macro-cards>div{padding:14px;background:#202a21;border:1px solid #344235;border-radius:9px}.nutrition-results small,.nutrition-results b,.macro-cards small,.macro-cards b{display:block}.nutrition-results small,.macro-cards small{font-size:9px;color:#91a18f}.nutrition-results b,.macro-cards b{font:700 15px Manrope;margin-top:7px;color:#e2ebdf}.macro-cards{grid-template-columns:repeat(3,1fr)}.macro-cards b{color:#b8ed70}.fields input[type=range]{accent-color:#b8ed70;padding:0;min-height:24px}
+
+.macro-warning{border:1px solid #8b6535;background:#302619;color:#f1c78d;border-radius:8px;padding:11px;font-size:10px;line-height:1.5}
